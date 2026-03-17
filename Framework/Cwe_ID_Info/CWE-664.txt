@@ -1,0 +1,1 @@
+CWE-664(Improper Control of a Resource Through its Lifetime):Resources often have explicit instructions on how to be created, used and destroyed. When code does not follow these instructions, it can lead to unexpected behaviors and potentially exploitable states.

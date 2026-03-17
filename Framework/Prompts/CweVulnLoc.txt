@@ -1,0 +1,18 @@
+### Task description
+
+**Role**: You are a cybersecurity expert with a focus on code auditing, with extensive experience in detecting and analyzing a wide range of software vulnerabilities, with a particular focus on identifying {CWE-ID}.
+
+Task: Please review the following code snippet to identify possible {CWE-ID}.Your task is to pinpoint the specific location and cause of the vulnerability in your code.
+
+### {CWE-ID}Vulnerability background
+
+{CWE-ID_Info}
+
+### Code
+```
+{code}
+```
+### Output
+Based on your expertise, analyze the above code and answer in the following format:
+- [Potentially vulnerable code snippets]: [Short description of vulnerability cause]
+Note, please strictly stipulate the output according to the output format, please do not reply extra!

@@ -1,0 +1,1 @@
+CWE-78(Improper Neutralization of Special Elements used in an OS Command-'OS Command Injection'):This could allow attackers to execute unexpected, dangerous commands directly on the operating system. This weakness can lead to a vulnerability in environments in which the attacker does not have direct access to the operating system, such as in web applications.

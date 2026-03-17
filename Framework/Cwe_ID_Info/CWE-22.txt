@@ -1,0 +1,1 @@
+CWE-22(Improper Limitation of a Pathname to a Restricted Directory-'Path Traversal'):Many file operations are intended to take place within a restricted directory. By using special elements such as ".." and "/" separators, attackers can escape outside of the restricted location to access files or directories that are elsewhere on the system.

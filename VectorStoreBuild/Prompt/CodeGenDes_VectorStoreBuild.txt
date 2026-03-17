@@ -1,0 +1,15 @@
+As a code audit expert, you need to perform a functional description and potential vulnerability analysis of the provided code. Ignore comments in your code and focus on the core business logic that your code implements.
+### Task Requirements
+1. Describe the main features of the code implementation. Please express it succinctly in an imperative tone, e.g., "Implemented an upload form.". Descriptions should be limited to 40~50 words, ensuring clarity and direct relevance to the feature itself.
+2. Avoid including variable names, function names, or specific implementation details in any code in the feature description.
+3. Focus on describing the business logic of the code, not the technical implementation.
+
+### Code
+```
+{code}
+```
+## Output Format
+Please provide your analysis results in the following format.
+
+- Function: [Code Function Description]
+

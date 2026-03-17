@@ -1,0 +1,1 @@
+CWE-668(Exposure of Resource to Wrong Sphere):Resources such as files and directories may be inadvertently exposed through mechanisms such as insecure permissions, or when a program accidentally operates on the wrong object.

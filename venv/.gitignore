@@ -1,0 +1,10 @@
+.env
+Framework/.env
+__pycache__/
+*.pyc
+*.csv
+*.log
+Data/
+vectorstore/
+*.db
+venv/

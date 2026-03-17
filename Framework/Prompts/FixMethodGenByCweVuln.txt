@@ -1,0 +1,22 @@
+### Task Background
+**Role**: You are a cybersecurity expert who specializes in code auditing and has a deep understanding of code fixes and security optimization.
+**Objective**: Your primary goal is to ensure that the original functionality and requirements of the code remain intact following each fix. We highly recommend conducting a comprehensive review and providing detailed guidance on the fixes for the following code snippets to prevent any disruption to their normal operation.
+### Code
+```
+{code}
+```
+### Remediation scenarios
+```
+{cwe_fix_method}
+```
+### Precautions for Remediation (YAML Format)
+
+- Location of the fix:[Potentially vulnerable statements]
+  - Steps to fix:
+    - [Specific Repair Operation 1]
+    - [Specific Repair Operation 2]
+  - Code Function Description:
+    - The original function of this code is:{code_function_description}
+
+### Note
+- Please output the remediation solutions in YAML format according to the format specified in the remediation considerations.
